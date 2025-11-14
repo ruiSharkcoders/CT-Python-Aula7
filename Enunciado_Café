@@ -1,0 +1,24 @@
+Vais criar um programa que funciona como um menu de uma cafetaria interativo!
+O programa deve:
+
+Perguntar ao utilizador qual bebida pretende pedir.
+
+Usar match-case para determinar o preço da bebida.
+
+Perguntar quantas chávenas quer pedir.
+
+Calcular o total a pagar.
+
+Mostrar uma mensagem divertida usando format.
+
+Bebidas disponíveis e preços:
+    Bebida	    Preço (€):
+    café	        5
+    cappuccino	    7
+    chocolate	    6
+    chá	            4
+
+
+Desafios extra:
+-Adicionar mais bebidas ao menu com preços diferentes.
+-Permitir pedir 2 bebidas diferentes no mesmo pedido.-
